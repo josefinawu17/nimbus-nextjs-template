@@ -1,7 +1,7 @@
 # This is a Nimbus app
 
 Created from the Nimbus template by `create_nimbus_app`, and deployed by Nimbus —
-not by Vercel, not by `railway up`, not by a GitHub Action in this repo.
+not by another platform's CLI, not by a GitHub Action in this repo.
 
 **Everything that touches the platform goes through the Nimbus MCP server**, which
 carries the caller's identity — the only thing that tells Nimbus which organization
@@ -52,9 +52,8 @@ When applying organization branding from `get_company_branding` /
 
 - If `favicon_url` is set, download it to `src/app/icon.png` (or `icon.svg` /
   `icon.ico` matching the file type).
-- **Never** leave or recreate `src/app/favicon.ico` from the old Vercel /
-  create-next-app default — the App Router always injects that file and it will
-  override `icon.*` in the browser tab.
+- **Never** add `src/app/favicon.ico` — the App Router always injects that file and
+  it will override `icon.*` in the browser tab.
 - If `favicon_url` is empty, keep this template's neutral `src/app/icon.svg`.
 
 @AGENTS.md

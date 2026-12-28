@@ -1,15 +1,16 @@
 # This is a Nimbus app
 
 Created from the Nimbus template by `create_nimbus_app`, and deployed by Nimbus —
-not by Vercel, not by `railway up`, not by a GitHub Action in this repo.
+not by another platform's CLI, not by a GitHub Action in this repo.
 
 **Everything that touches the platform goes through the Nimbus MCP server**, which
 carries the caller's identity — the only thing that tells Nimbus which organization
-and which app a request belongs to. The connection comes from the `nimbus` plugin
-([`lanzark/nimbus-plugin`](https://github.com/lanzark/nimbus-plugin)), which
-`.claude/settings.json` registers and enables, so it is there once the folder is
-trusted. If it is not, stop and tell the user to run `/plugin install nimbus@lanzark`
-and `/mcp` — never reach for `gh`, a personal access token, or another deploy tool
+and which app a request belongs to. Any connection to it works: the Nimbus connector,
+or the `nimbus` plugin
+([`lanzark/nimbus-plugin`](https://github.com/lanzark/nimbus-plugin)) that
+`.claude/settings.json` enables in Claude Code. If you have no Nimbus tools, stop and
+ask the user to connect Nimbus (in Claude Code: `/plugin install nimbus@lanzark`, then
+`/mcp`) — never reach for `gh`, a personal access token, or another deploy tool
 instead.
 
 **The MCP server describes itself.** Its own instructions and prompts are the
@@ -52,9 +53,8 @@ When applying organization branding from `get_company_branding` /
 
 - If `favicon_url` is set, download it to `src/app/icon.png` (or `icon.svg` /
   `icon.ico` matching the file type).
-- **Never** leave or recreate `src/app/favicon.ico` from the old Vercel /
-  create-next-app default — the App Router always injects that file and it will
-  override `icon.*` in the browser tab.
-- If `favicon_url` is empty, keep this template's neutral `src/app/icon.svg`.
+- **Never** add `src/app/favicon.ico` — the App Router always injects that file and
+  it will override `icon.*` in the browser tab.
+- If `favicon_url` is empty, keep this template's Nimbus `src/app/icon.svg`.
 
 @AGENTS.md

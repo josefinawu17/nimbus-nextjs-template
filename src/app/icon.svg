@@ -1,8 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="8" fill="#0B1220"/>
-  <path
-    d="M8 19.5c0-3.5 2.6-6.2 6.1-6.2 1.1 0 2.1.3 3 .8.9-2.6 3.3-4.4 6.1-4.4 3.6 0 6.3 2.8 6.3 6.2 0 .3 0 .6-.1.9H8.2c-.1-.4-.2-.8-.2-1.3z"
-    fill="#E8EEF7"
-  />
-  <circle cx="11.5" cy="14.2" r="1.4" fill="#7EB6FF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Nimbus">
+  <rect x=".5" y=".5" width="31" height="31" rx="7" fill="#fff" stroke="#e5e5e3"/>
+  <!-- Letter n (Newsreader) drawn as a path: an SVG favicon cannot load a webfont. -->
+  <path transform="translate(5.20 25) scale(0.0166 -0.0166)" d="M367 713V94L522 47V0H57V47L212 94V690Q196 706 161.0 724.5Q126 743 58 768V796L308 902H332ZM657 47 813 94V574Q813 631 789.5 671.0Q766 711 720.0 732.5Q674 754 605 754Q527 754 458.5 727.0Q390 700 358 662L322 695Q382 755 431.5 794.5Q481 834 525.5 857.5Q570 881 616.0 891.0Q662 901 714 901Q843 901 905.0 822.5Q967 744 967 577V94L1124 47V0H657Z" fill="#252525"/>
+  <circle cx="24.6" cy="8.4" r="2.6" fill="#ff5400"/>
 </svg>

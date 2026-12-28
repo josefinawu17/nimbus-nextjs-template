@@ -54,6 +54,6 @@ When applying organization branding from `get_company_branding` /
   `icon.ico` matching the file type).
 - **Never** add `src/app/favicon.ico` — the App Router always injects that file and
   it will override `icon.*` in the browser tab.
-- If `favicon_url` is empty, keep this template's neutral `src/app/icon.svg`.
+- If `favicon_url` is empty, keep this template's Nimbus `src/app/icon.svg`.
 
 @AGENTS.md

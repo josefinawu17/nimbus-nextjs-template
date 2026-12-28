@@ -1,3 +1,5 @@
+**Read `CLAUDE.md` before changing anything.** It holds this app's rules for every agent, not only Claude.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 # This is NOT the Next.js you know

@@ -5,11 +5,12 @@ not by another platform's CLI, not by a GitHub Action in this repo.
 
 **Everything that touches the platform goes through the Nimbus MCP server**, which
 carries the caller's identity — the only thing that tells Nimbus which organization
-and which app a request belongs to. The connection comes from the `nimbus` plugin
-([`lanzark/nimbus-plugin`](https://github.com/lanzark/nimbus-plugin)), which
-`.claude/settings.json` registers and enables, so it is there once the folder is
-trusted. If it is not, stop and tell the user to run `/plugin install nimbus@lanzark`
-and `/mcp` — never reach for `gh`, a personal access token, or another deploy tool
+and which app a request belongs to. Any connection to it works: the Nimbus connector,
+or the `nimbus` plugin
+([`lanzark/nimbus-plugin`](https://github.com/lanzark/nimbus-plugin)) that
+`.claude/settings.json` enables in Claude Code. If you have no Nimbus tools, stop and
+ask the user to connect Nimbus (in Claude Code: `/plugin install nimbus@lanzark`, then
+`/mcp`) — never reach for `gh`, a personal access token, or another deploy tool
 instead.
 
 **The MCP server describes itself.** Its own instructions and prompts are the

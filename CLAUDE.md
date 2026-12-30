@@ -34,8 +34,12 @@ This is a real product surface, not a scaffold — leave it looking deliberate.
 
 - Build with the App Router under `src/app`. Server Components by default; add
   `"use client"` only where interactivity actually requires it.
-- Style with Tailwind v4 (configured via `@tailwindcss/postcss`); keep dark mode
-  working, since the template ships with it.
+- Build every screen with **`@lanzark/nimbus-ui`**. Its README
+  (`node_modules/@lanzark/nimbus-ui/README.md`) is the catalog and the rules for the
+  installed version: read it before writing UI. Write a component of your own only
+  for what it does not have, with its tokens (`bg-card`, `text-muted-foreground`…).
+- The brand lives only in `src/app/theme.ts`: no color literals anywhere else. Style
+  with Tailwind v4 (configured via `@tailwindcss/postcss`); dark mode follows the theme.
 - Prefer fewer, simpler layouts over clever ones. No broken spacing, no misaligned
   elements, no placeholder copy left behind.
 - `npm run build` must pass before you push — it is the same build Nimbus runs, so a
